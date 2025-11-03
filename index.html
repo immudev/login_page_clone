@@ -4,33 +4,289 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Codecademy login clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>UI/UX Designer Portfolio</title>
 </head>
 <body>
-    <div class="container">
-        <dev class="header">
-            <h1>Login to Codecademy</h1>
-        </dev>
-        <form action="">
-            <label for="">Username or Email</label>
-            <input type="text" id="" name="">
-            <label for="">Passsword</label>
-            <input type="password" id="" name="">
-            <a href="#">I forget my password</a>
-            <input type="submit" value="Log In">
-        </form>
-        <div class="footer">
-            <h3>Login with other account</h3>
-            <div class="image">
-                 <img src="images/1.png" alt="">;
-                 <img src="images/2.png" alt="">;
-                 <img src="images/3.png" alt="">;
-                 <img src="images/4.png" alt="">;
-                 <img src="images/5.jpg" alt="">;
-            </div>
-            <a href="#">Not a menber yet?<strong>Sign up free</strong></a>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Portfolio</a>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#work" class="nav-link">Work</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
         </div>
-    </div>
-    
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content animate-on-scroll">
+            <p class="hero-subtitle">UI/UX Designer</p>
+            <h1 class="hero-title">Creating Digital<br>Experiences That Matter</h1>
+            <p class="hero-description">Transforming ideas into intuitive and beautiful designs that users love</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Services</h2>
+            <p class="section-subtitle animate-on-scroll">What I Do Best</p>
+            
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M9 3v18"/>
+                        </svg>
+                    </div>
+                    <h3>UI Design</h3>
+                    <p>Crafting beautiful and functional user interfaces that enhance user experience and brand identity</p>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 16v-4"/>
+                            <path d="M12 8h.01"/>
+                        </svg>
+                    </div>
+                    <h3>UX Research</h3>
+                    <p>Understanding user needs through research and testing to create data-driven design solutions</p>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <path d="M8 21h8"/>
+                            <path d="M12 17v4"/>
+                        </svg>
+                    </div>
+                    <h3>Prototyping</h3>
+                    <p>Building interactive prototypes to validate ideas and streamline the development process</p>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Design Systems</h3>
+                    <p>Creating scalable design systems that ensure consistency across all digital products</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Featured Work</h2>
+            <p class="section-subtitle animate-on-scroll">Recent Projects</p>
+            
+            <div class="work-grid">
+                <div class="work-item animate-on-scroll">
+                    <div class="work-image">
+                        <img src="images/1.png" alt="Project 1">
+                        <div class="work-overlay">
+                            <h3>E-Commerce Platform</h3>
+                            <p>UI/UX Design • 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-item animate-on-scroll">
+                    <div class="work-image">
+                        <img src="images/2.png" alt="Project 2">
+                        <div class="work-overlay">
+                            <h3>Mobile Banking App</h3>
+                            <p>UX Research • 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-item animate-on-scroll">
+                    <div class="work-image">
+                        <img src="images/3.png" alt="Project 3">
+                        <div class="work-overlay">
+                            <h3>SaaS Dashboard</h3>
+                            <p>UI Design • 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-item animate-on-scroll">
+                    <div class="work-image">
+                        <img src="images/4.png" alt="Project 4">
+                        <div class="work-overlay">
+                            <h3>Fitness Tracking App</h3>
+                            <p>Product Design • 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-item animate-on-scroll">
+                    <div class="work-image">
+                        <img src="images/5.jpg" alt="Project 5">
+                        <div class="work-overlay">
+                            <h3>Social Media Platform</h3>
+                            <p>UI/UX Design • 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-item animate-on-scroll">
+                    <div class="work-image">
+                        <img src="images/1.png" alt="Project 6">
+                        <div class="work-overlay">
+                            <h3>Travel Booking Website</h3>
+                            <p>Web Design • 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text animate-on-scroll">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">Passionate Designer</p>
+                    <p class="about-description">
+                        I'm a UI/UX designer with over 5 years of experience creating digital experiences 
+                        that are both beautiful and functional. My approach combines user research, 
+                        creative design, and strategic thinking to solve complex problems.
+                    </p>
+                    <p class="about-description">
+                        I believe great design is invisible – it just works. My goal is to create 
+                        interfaces that feel natural and intuitive, allowing users to focus on what matters most.
+                    </p>
+                    
+                    <div class="skills">
+                        <h3>Skills & Tools</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Adobe XD</span>
+                            <span class="skill-tag">Sketch</span>
+                            <span class="skill-tag">Prototyping</span>
+                            <span class="skill-tag">User Research</span>
+                            <span class="skill-tag">Wireframing</span>
+                            <span class="skill-tag">Design Systems</span>
+                            <span class="skill-tag">HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-stats animate-on-scroll">
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>30+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>15+</h3>
+                        <p>Awards Won</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Get In Touch</h2>
+            <p class="section-subtitle animate-on-scroll">Let's Work Together</p>
+            
+            <div class="contact-content">
+                <div class="contact-info animate-on-scroll">
+                    <h3>Let's create something amazing</h3>
+                    <p>Have a project in mind? I'd love to hear about it. Send me a message and let's discuss how we can work together.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span>hello@designer.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>San Francisco, CA</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Dribbble</a>
+                        <a href="#" class="social-link">Behance</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+
+                <form class="contact-form animate-on-scroll">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 UI/UX Designer Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
