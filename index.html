@@ -4,33 +4,163 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Codecademy login clone</title>
+    <title>UI/UX Designer Portfolio</title>
 </head>
 <body>
-    <div class="container">
-        <dev class="header">
-            <h1>Login to Codecademy</h1>
-        </dev>
-        <form action="">
-            <label for="">Username or Email</label>
-            <input type="text" id="" name="">
-            <label for="">Passsword</label>
-            <input type="password" id="" name="">
-            <a href="#">I forget my password</a>
-            <input type="submit" value="Log In">
-        </form>
-        <div class="footer">
-            <h3>Login with other account</h3>
-            <div class="image">
-                 <img src="images/1.png" alt="">;
-                 <img src="images/2.png" alt="">;
-                 <img src="images/3.png" alt="">;
-                 <img src="images/4.png" alt="">;
-                 <img src="images/5.jpg" alt="">;
-            </div>
-            <a href="#">Not a menber yet?<strong>Sign up free</strong></a>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Portfolio</a>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#work" class="nav-link">Work</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
         </div>
-    </div>
-    
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content fade-in">
+            <h1 class="hero-title">UI/UX Designer</h1>
+            <p class="hero-subtitle">Creating meaningful digital experiences through thoughtful design</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">UI</div>
+                    <h3>UI Design</h3>
+                    <p>Crafting beautiful and intuitive user interfaces that engage and delight users</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">UX</div>
+                    <h3>UX Research</h3>
+                    <p>Understanding user needs through research and data-driven insights</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">PR</div>
+                    <h3>Prototyping</h3>
+                    <p>Building interactive prototypes to validate ideas and test solutions</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">BR</div>
+                    <h3>Branding</h3>
+                    <p>Developing cohesive brand identities that resonate with audiences</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work">
+        <div class="container">
+            <h2 class="section-title">Selected Work</h2>
+            <div class="work-grid">
+                <div class="work-item">
+                    <div class="work-image">
+                        <div class="work-placeholder">Project 01</div>
+                    </div>
+                    <div class="work-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Mobile App Design</p>
+                    </div>
+                </div>
+                <div class="work-item">
+                    <div class="work-image">
+                        <div class="work-placeholder">Project 02</div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Banking Dashboard</h3>
+                        <p>Web Application</p>
+                    </div>
+                </div>
+                <div class="work-item">
+                    <div class="work-image">
+                        <div class="work-placeholder">Project 03</div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Fitness Tracker</h3>
+                        <p>Mobile App Design</p>
+                    </div>
+                </div>
+                <div class="work-item">
+                    <div class="work-image">
+                        <div class="work-placeholder">Project 04</div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Social Platform</h3>
+                        <p>UI/UX Design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p>I'm a passionate UI/UX designer with over 5 years of experience creating digital products that solve real problems. My approach combines user research, creative thinking, and attention to detail to deliver exceptional experiences.</p>
+                    <p>I believe great design is invisible—it just works. My goal is to create interfaces that are not only beautiful but also intuitive and accessible to everyone.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Adobe XD</span>
+                        <span class="skill-tag">Sketch</span>
+                        <span class="skill-tag">Prototyping</span>
+                        <span class="skill-tag">User Research</span>
+                        <span class="skill-tag">Wireframing</span>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-placeholder">Designer</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="contact-subtitle">Have a project in mind? Let's create something amazing together.</p>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <p>email@designer.com</p>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Dribbble</a>
+                    <a href="#">Behance</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 UI/UX Designer. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
